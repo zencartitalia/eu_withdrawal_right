@@ -1,4 +1,46 @@
-                    GNU GENERAL PUBLIC LICENSE
+# Licenza
+
+EU Withdrawal Right / Diritto di Recesso per Zen Cart 1.5.8
+
+Versione: 1.0.3
+
+Copyright (C) 2026 Roberto Rubellini | Proteina CReativa srl
+
+Realizzato da Roberto Rubellini | Proteina CReativa srl
+(r.rubellini@proteinacreativa.com) in collaborazione con
+Sandro Carnel | Opzione.com (sandro@opzione.com).
+
+SPDX-License-Identifier: GPL-2.0-or-later
+
+Questo programma e software libero: puoi ridistribuirlo e/o modificarlo
+secondo i termini della GNU General Public License, come pubblicata dalla
+Free Software Foundation, versione 2 della Licenza o, a tua scelta, qualsiasi
+versione successiva.
+
+Questo programma e distribuito nella speranza che sia utile, ma SENZA ALCUNA
+GARANZIA; senza neppure la garanzia implicita di COMMERCIABILITA o IDONEITA
+PER UN PARTICOLARE SCOPO. Vedere la GNU General Public License per maggiori
+dettagli.
+
+Dovresti aver ricevuto una copia della GNU General Public License insieme a
+questo programma. In caso contrario, consulta:
+
+https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+
+## Note
+
+Questo plugin e pensato per Zen Cart 1.5.8 e deve essere usato nel rispetto
+della licenza di Zen Cart e delle licenze dei componenti eventualmente presenti
+nel negozio in cui viene installato.
+
+I testi legali relativi al diritto di recesso, alle condizioni di vendita e
+alle informative del negozio devono essere verificati dal titolare del sito o
+da un consulente legale prima della pubblicazione.
+
+
+
+
+                  GNU GENERAL PUBLIC LICENSE
                        Version 2, June 1991
 
  Copyright (C) 1989, 1991 Free Software Foundation, Inc.,
